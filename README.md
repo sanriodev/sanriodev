@@ -18,6 +18,4 @@ I use Gitlab at work, and my own Gitlab instance for my own projects, but you ca
 
 ## 📫
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matteo-juen-6050bb284/)
-
 My <a href="https://raw.githubusercontent.com/sanriodev/sanriodev/main/key.gpg" target="_blank">public OpenPGP key block</a> to send me cool encrypted messages!
