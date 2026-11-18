@@ -6,12 +6,9 @@ I use Gitlab at work, and my own Gitlab instance for my own projects, but you ca
   <summary>🛠️ check this out!</summary>
 
   - check out **[TickTrack - die WG App](https://tick-track.app)** for an amazing way to share lists, notes and calendars with your roommates.
-  - Send **[BingusBoingus](https://github.com/BingusBoingus-Developer-Team/BingusBoingus)** an [Invitation](https://discord.com/oauth2/authorize?client_id=1148302315674144778) to your discord server
-  - Install **[goji-CLI](https://github.com/sanriodev/goji)**
+  - Install **[mountkeeper](https://github.com/sanriodev/mountkeeper)** a beautiful native macOS SMB Share manager with tons of features.
     - ```zsh
-      brew tap sanriodev/homebrew-goji && brew install goji
-      or
-      go install github.com/sanriodev/goji@latest
+      brew tap sanriodev/mountkeeper https://github.com/sanriodev/mountkeeper && brew install mountkeeper
       ```
 
 </details>
